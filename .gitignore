@@ -1,0 +1,36 @@
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Flutter / Dart
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/build/
+app/.pub-cache/
+app/ios/Pods/
+app/ios/Flutter/ephemeral/
+app/android/.gradle/
+app/android/local.properties
+app/android/key.properties
+*.jks
+*.keystore
+
+# Supabase local
+supabase/.branches/
+supabase/.temp/
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+google-services.json
+GoogleService-Info.plist
+
+# Backups and local dumps
+*.dump
+*.sql.gz
